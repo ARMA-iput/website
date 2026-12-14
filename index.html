@@ -1,216 +1,131 @@
-<!DOCTYPE html>  </html>
+<!doctype html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ARMA サバイバルゲームサークル公式サイト。初心者向けガイドや活動情報を掲載。">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101211">
+<meta name="description" content="ARMA サバイバルゲーム初心者向けガイド">
 <title>ARMA | Survival Game Circle</title>
-<style>
-:root {
-  --bg:#101419;
-  --panel:#1a2229;
-  --accent:#a6b59c;
-  --text:#edf0ed;
-  --muted:#a4adae;
-}
-* {box-sizing:border-box;scroll-behavior:smooth}
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:"Helvetica Neue",Arial,"Noto Sans JP",sans-serif;
-  line-height:1.8;
-}
-a {color:inherit;text-decoration:none}
-header {
-  position:sticky;top:0;z-index:10;
-  background:#101419ed;
-  border-bottom:1px solid #303a40;
-  padding:15px 7%;
-  display:flex;justify-content:space-between;align-items:center;
-}
-.logo {font-size:25px;font-weight:800;letter-spacing:5px}
-nav {display:flex;gap:23px;font-size:12px;color:#c5ceca}
-nav a:hover {color:var(--accent)}
-.hero {
-  min-height:570px;
-  display:flex;align-items:center;
-  padding:80px 10%;
-  background:
-  linear-gradient(90deg,#101419ee,#10141977),
-  url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=80")
-  center/cover;
-}
-.hero-content {max-width:650px}
-.eyebrow {color:var(--accent);letter-spacing:4px;font-size:12px}
-h1 {font-size:clamp(48px,8vw,85px);line-height:1.1;margin:20px 0}
-.hero p {color:#d1d8d3;max-width:500px}
-.btn {
-  display:inline-block;margin-top:25px;padding:12px 28px;
-  border:1px solid var(--accent);color:var(--accent);
-  letter-spacing:2px;font-size:12px;
-}
-.btn:hover {background:var(--accent);color:#101419}
-section {padding:85px 9%;scroll-margin-top:70px}
-.section-label {color:var(--accent);letter-spacing:4px;font-size:11px}
-h2 {font-size:34px;margin:8px 0 30px}
-h3 {font-size:19px}
-.lead {color:var(--muted);max-width:700px}
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:18px;margin-top:35px;
-}
-.card {
-  background:var(--panel);
-  padding:25px;
-  border:1px solid #303a40;
-}
-.card p {color:var(--muted);font-size:14px}
-.number {font-size:35px;color:var(--accent);font-weight:700}
-.alt {background:#151c22}
-.notice {
-  border-left:3px solid var(--accent);
-  background:#202a2c;padding:18px 22px;
-  margin-top:25px;color:#d0d9d3;font-size:14px;
-}
-footer {
-  padding:45px 9%;border-top:1px solid #303a40;
-  color:var(--muted);font-size:12px;
-}
-footer strong {font-size:25px;letter-spacing:5px;color:white}
-@media(max-width:700px) {
-  header {padding:12px 5%;flex-wrap:wrap;gap:10px}
-  nav {gap:12px;flex-wrap:wrap;font-size:10px}
-  section {padding:65px 6%}
-  .hero {min-height:480px;padding:65px 7%}
-  h2 {font-size:28px}
-}
-</style>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-
-<header>
-  <a href="#home" class="logo">ARMA</a>
-  <nav>
- 
-    <a href="#beginner">BEGINNER</a>
-    <a href="#gun">AIRSOFT GUN</a>
-    <a href="#safety">SAFETY</a>
-  
+<header class="header">
+  <a class="logo" href="#top">ARMA<span>.</span></a>
+  <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="メインメニュー">
+    <a href="#beginner">BEGINNER</a><a href="#airsoft">AIRSOFT GUN</a>
+    <a href="#equipment">EQUIPMENT</a><a href="#maintenance">MAINTENANCE</a>
+    <a href="#battery">BATTERY</a><a href="#safety">SAFETY</a>
   </nav>
 </header>
-
-<main>
-<div class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">SURVIVAL GAME CIRCLE</div>
-    <h1>PLAY SMART.<br>PLAY SAFE.</h1>
-    <p>サバイバルゲームを、もっと身近に。<br>
-    ARMAはサバイバルゲームを通じて、
-    新しい仲間と楽しみを共有するサークルです。</p>
-    <a class="btn" href="#about">DISCOVER ARMA →</a>
+<main id="top">
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">SURVIVAL GAME CIRCLE</p>
+    <h1>PLAY SMART.<br><span>PLAY SAFE.</span></h1>
+    <p class="hero-lead">サバイバルゲームを、もっと身近に。</p>
+    <p class="muted">初心者向けの基礎知識から、装備・メンテナンス・安全管理まで。</p>
+    <a class="link" href="#beginner">EXPLORE GUIDE　↘</a>
   </div>
-</div>
-
+  <div class="hero-mark">ARMA / FIELD MANUAL</div>
 </section>
 
-<section class="alt" id="beginner">
-  <div class="section-label">01 / BEGINNER GUIDE</div>
-  <h2>サバゲーを始めるには</h2>
-  <p class="lead">初めてのサバゲー。まずは必要最低限なものを確認しましょう。</p>
-  <div class="grid">
-    <div class="card">
-      <h3>01. フェイスガード</h3>
-      <p>最も重要な装備。サバゲー対応の目や口を保護できる製品を使用します。フィールドによっては使えないものもあるので、フィールドの規定を必ず確認しましょう。</p>
-    </div>
-    <div class="card">
-      <h3>02. 動きやすい服装</h3>
-      <p>肌の露出を抑え、動きやすく丈夫な服装を選びましょう。長袖・長ズボンが基本です。</p>
-    </div>
-    <div class="card">
-      <h3>03. エアガン</h3>
-      <p>フィールドの規定に適合したエアガンを用意しましょう。初心者はレンタルから始める方法もあります。</p>
-    </div>
-    <div class="card">
-      <h3>04. BB弾</h3>
-      <p>フィールドによって使用可能な重量・種類・材質が違うので確認しましょう。</p>
-    </div>
-    <div class="card">
-      <h3>05. 飲み物</h3>
-      <p>屋外では特に水分補給が重要です。休憩できる準備もしておきましょう。</p>
-    </div>
+<section class="section" id="beginner">
+  <div class="heading"><p class="eyebrow">01 / BEGINNER GUIDE</p><h2>サバゲーを始めるには</h2><p>初めて参加する前に、基本の装備と準備を確認しましょう。</p></div>
+  <div class="cards five">
+    <article class="card"><b>01</b><h3>ゴーグル・フェイスガード</h3><p>目と顔を守るため、フィールドが認める保護具を必ず用意します。</p></article>
+    <article class="card"><b>02</b><h3>動きやすい服装</h3><p>肌の露出を抑えられる長袖・長ズボンと、動きやすい靴を選びましょう。</p></article>
+    <article class="card"><b>03</b><h3>エアガン</h3><p>施設の規定に適合したものを使用。初回はレンタルもおすすめです。</p></article>
+    <article class="card"><b>04</b><h3>BB弾</h3><p>使用可能な重量・材質は施設ごとに異なります。指定品を確認しましょう。</p></article>
+    <article class="card"><b>05</b><h3>飲み物・タオル</h3><p>水分補給用の飲み物と汗を拭くタオルを準備してください。</p></article>
   </div>
-  <div class="notice">
-    ※ 初参加の場合は、装備のレンタルを利用すると初期費用を抑えられます。
-  </div>
+  <p class="note">予約時にレンタル品、集合時間、持ち物、当日のルールを確認しましょう。</p>
 </section>
 
-<section id="gun">
-  <div class="section-label">02 / AIRSOFT GUN</div>
-  <h2>エアガンの仕組みと種類</h2>
-  <p class="lead">
-    エアガンは圧縮された空気などの力でBB弾を発射する玩具です。
-    主な種類と特徴を紹介します。
-  </p>
-  <div class="grid">
-    <div class="card">
-      <h3>電動ガン</h3>
-      <p>バッテリーの電力でモーターを動かし、BB弾を発射するエアガンです。連射が可能で、安定した性能を持つため、初心者にも扱いやすい種類です。</p>
-    </div>
-    <div class="card">
-      <h3>ガスガン</h3>
-      <p>フロンガス（ノンフロンガス）かCO2のどちらかのガスの圧力を利用してBB弾を発射するエアガンです。実銃に近い動作や反動を楽しめるのが特徴で、特にリアルな操作感を求める人に人気があります。</p>
-    </div>
-    <div class="card">
-      <h3>エアコッキングガン</h3>
-      <p>手動でスライドやボルトを操作し、内部のスプリングに空気を圧縮してBB弾を発射するエアガンです。電池やガスを必要とせず、構造が比較的シンプルなのが特徴です。</p>
-    </div>
+<section class="section dark" id="airsoft">
+  <div class="heading"><p class="eyebrow">02 / AIRSOFT GUN</p><h2>エアガンの種類</h2><p>代表的な3種類の特徴を紹介します。</p></div>
+  <div class="rows">
+    <article><span>01</span><div><h3>電動ガン <small>ELECTRIC</small></h3><p>バッテリーでモーターを動かし、内部機構で空気を圧縮して発射します。連射できるモデルが多く、幅広く使われています。</p></div></article>
+    <article><span>02</span><div><h3>ガスガン <small>GAS</small></h3><p>ガスの圧力を利用して発射します。ブローバック式はスライドが動くなど、リアルな操作感が特徴です。</p></div></article>
+    <article><span>03</span><div><h3>エアコッキングガン <small>SPRING</small></h3><p>手動でスプリングを圧縮して発射します。電池やガスを必要としないシンプルな構造です。</p></div></article>
   </div>
-  <div class="notice">
-    エアガンにはそれぞれ特徴があります。購入時は対象年齢、法令、製品の仕様、
-    フィールドの威力規定を確認しましょう。
-  </div>
+  <p class="note">購入・使用前に対象年齢、製品仕様、関係法令、フィールドの威力・使用規定を確認してください。</p>
 </section>
 
-<section class="alt" id="safety">
-  <div class="section-label">03 / SAFETY FIRST</div>
-  <h2>安全な取り扱い</h2>
-  <p class="lead">サバイバルゲームを楽しむために、必ず守りたい基本ルール。</p>
-  <div class="grid">
-    <div class="card">
-      <h3>ゴーグルを外さない</h3>
-      <p>ゲーム中はもちろん、フィールドが指定する安全区域以外では絶対に外さないこと。</p>
-    </div>
-    <div class="card">
-      <h3>人に向けない</h3>
-      <p>ゲーム中以外は人や動物に銃口を向けず、トリガーに指をかけないこと。</p>
-    </div>
-    <div class="card">
-      <h3>セーフティを守る</h3>
-      <p>指定された場所でのみ発射し、安全区域ではマガジンを外し、残弾処理など施設のルールに従うこと。</p>
-    </div>
-    <div class="card">
-      <h3>適切に保管する</h3>
-      <p>使用しないときは安全な状態にしてケースなどに収納し、子どもの手の届かない場所に保管すること。</p>
-    </div>
+<section class="section" id="equipment">
+  <div class="heading"><p class="eyebrow">03 / EQUIPMENT GUIDE</p><h2>装備をそろえる</h2><p>最初は安全に関わる装備を優先し、必要に応じて追加しましょう。</p></div>
+  <div class="cards two">
+    <article class="card"><b>01 / PROTECTION</b><h3>ゴーグル・フェイスガード</h3><p>フィールドが認める保護性能・形状のものを選びます。隙間やズレがないか装着状態も確認してください。</p></article>
+    <article class="card"><b>02 / CLOTHING</b><h3>グローブ・服装</h3><p>手や肌の露出を減らし、動きやすさと季節に合った快適性を重視します。</p></article>
+    <article class="card"><b>03 / CARRY</b><h3>マガジン・ポーチ</h3><p>使用するエアガンに適合するマガジンを選び、必要になってから携行用ポーチを追加しましょう。</p></article>
+    <article class="card"><b>04 / STORAGE</b><h3>ケース・バッグ</h3><p>エアガンを外から見えない状態で安全に運搬できるケースを用意しましょう。</p></article>
   </div>
-  <div class="notice">
-    エアガンを屋外や公共の場所で露出させないこと。運搬時は必ずケースに収納し、
-    各施設の安全規則と関係法令を守りましょう。
-  </div>
+  <p class="note">装備の使用可否は施設ごとに異なります。購入前に参加予定フィールドのレギュレーションを確認してください。</p>
 </section>
 
+<section class="section dark" id="maintenance">
+  <div class="heading"><p class="eyebrow">04 / MAINTENANCE</p><h2>使用後のメンテナンス</h2><p>使用後に状態を確認して、装備を良い状態で保ちましょう。</p></div>
+  <div class="cards two">
+    <article class="card"><b>01</b><h3>外装の確認</h3><p>汚れや水分を柔らかい布で拭き取り、ひび割れ・緩み・破損がないか確認します。</p></article>
+    <article class="card"><b>02</b><h3>バレルの清掃</h3><p>取扱説明書に従い、適切な用品で清掃します。無理な力を加えないでください。</p></article>
+    <article class="card"><b>03</b><h3>マガジンの確認</h3><p>変形・汚れ・ガス漏れなどの異常がないか確認し、製品指定の方法で保管します。</p></article>
+    <article class="card"><b>04</b><h3>安全な保管</h3><p>高温多湿・直射日光を避け、子どもの手が届かない場所に保管します。</p></article>
+  </div>
+  <p class="note">分解・注油・調整の方法は製品ごとに異なります。メーカーの取扱説明書を優先してください。</p>
+</section>
+
+<section class="section" id="battery">
+  <div class="heading"><p class="eyebrow">05 / BATTERY CARE</p><h2>バッテリーの取り扱い</h2><p>種類によって扱い方が異なります。バッテリーと充電器の説明書を必ず確認してください。</p></div>
+  <div class="cards two">
+    <article class="card battery"><b>LI-PO</b><h3>LiPo バッテリー</h3><ul>
+      <li>LiPo対応充電器を使用し、対応する充電モード・セル数を設定する。</li>
+      <li>充電中はその場を離れず、可燃物や高温になる場所を避ける。</li>
+      <li>長期保管時は充電器のストレージモード等で、メーカー指定の保管状態にする。</li>
+      <li>膨張・破損・異臭・異常発熱がある場合は使用・充電を中止する。</li>
+    </ul></article>
+    <article class="card battery"><b>NI-MH</b><h3>NiMH バッテリー</h3><ul>
+      <li>NiMH対応充電器を使用し、充電器の説明書に従う。</li>
+      <li>使用後は本体から取り外し、冷ましてから状態を確認する。</li>
+      <li>液漏れ・変形・異常発熱がある場合は使用・充電を中止する。</li>
+      <li>自然放電するため、保管中も定期的に状態を確認する。</li>
+    </ul></article>
+  </div>
+  <div class="warning"><strong>!</strong><p><b>共通の注意</b><br>端子の短絡、水濡れ、強い衝撃、高温、火気を避けてください。異常があるバッテリーは再使用せず、メーカー・販売店等に相談してください。発煙・発火時は近づかず安全を確保し、必要に応じて119番へ通報してください。</p></div>
+  <p class="note">廃棄方法は自治体・販売店の案内に従ってください。製品メーカーの指定・取扱説明書を優先します。</p>
+</section>
+
+<section class="section dark" id="safety">
+  <div class="heading"><p class="eyebrow">06 / SAFETY FIRST</p><h2>安全な取り扱い</h2><p>サバイバルゲームを楽しむために、必ず守りたい基本ルール。</p></div>
+  <div class="rows safety">
+    <article><span>01</span><div><h3>ゴーグルを外さない</h3><p>ゲーム中はもちろん、施設が指定する安全区域以外では外さないこと。</p></div></article>
+    <article><span>02</span><div><h3>人や動物に向けない</h3><p>ゲーム中以外は銃口を人や動物に向けず、トリガーに指をかけないこと。</p></div></article>
+    <article><span>03</span><div><h3>セーフティを守る</h3><p>指定された場所でのみ発射し、安全区域では施設のルールに従うこと。</p></div></article>
+    <article><span>04</span><div><h3>安全に運搬・保管する</h3><p>公共の場所でエアガンを露出させず、運搬時はケースに収納すること。</p></div></article>
+  </div>
+  <p class="slogan">RULES ARE NOT OPTIONAL.</p>
+</section>
+<section class="end"><p class="eyebrow">ARMA / FIELD MANUAL</p><h2>楽しむために、<br>安全を知ろう。</h2><p>参加前には各フィールドの最新レギュレーションを確認しましょう。</p></section>
 </main>
+<footer class="footer"><a class="logo" href="#top">ARMA<span>.</span></a><p>SURVIVAL GAME CIRCLE</p><small>© ARMA All Rights Reserved.</small></footer>
 
-<footer>
-  <strong>ARMA.</strong>
-  <p>SURVIVAL GAME CIRCLE</p>
-  <p>安全に、楽しく、自分らしく。</p>
-  <p>© ARMA All Rights Reserved.</p>
-</footer>
-
+<!-- PDF / 印刷メニュー -->
+<div class="print-tools" aria-label="印刷・PDF保存">
+  <button type="button" id="open-print">印刷・PDF保存</button>
+</div>
+<dialog id="print-dialog" class="print-dialog">
+  <form method="dialog" class="dialog-head"><div><p class="eyebrow">DOCUMENT EXPORT</p><h2>保存する内容を選択</h2></div><button class="close" aria-label="閉じる">×</button></form>
+  <p class="dialog-note">選択した項目だけを印刷・PDF保存できます。PDF保存は印刷画面で「PDFに保存」を選んでください。</p>
+  <div class="select-actions"><button type="button" id="select-all">すべて選択</button><button type="button" id="select-none">すべて解除</button></div>
+  <div class="check-list">
+    <label><input type="checkbox" value="beginner" checked> BEGINNER — 初心者ガイド</label>
+    <label><input type="checkbox" value="airsoft" checked> AIRSOFT GUN — エアガンの種類</label>
+    <label><input type="checkbox" value="equipment" checked> EQUIPMENT — 装備ガイド</label>
+    <label><input type="checkbox" value="maintenance" checked> MAINTENANCE — メンテナンス</label>
+    <label><input type="checkbox" value="battery" checked> BATTERY — バッテリー</label>
+    <label><input type="checkbox" value="safety" checked> SAFETY — 安全管理</label>
+  </div>
+  <div class="dialog-footer"><span id="selected-count">6項目を選択中</span><button type="button" id="print-selected" class="primary">選択した内容を印刷</button></div>
+</dialog>
 </body>
 </html>
-
-<script src="js/counter.js"></script>
